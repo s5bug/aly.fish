@@ -22,11 +22,11 @@
     "modern-normalize": "^3.0.1",
     "node-vibrant": "^4.0.4",
     "tsp-solver-nn": "^1.0.0",
-    "typescript": "^7.1.0-dev.20261126.1"
+    "typescript": "^7.1.0-dev.20261127.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@types/node": "^26.6.11",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.169.0"
   }
 }
