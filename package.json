@@ -10,10 +10,10 @@
     "fmt": "biome check --write"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/cloudflare": "^14.4.10",
     "@astrojs/ts-content-mapper": "^0.2.0",
     "@astrojs/ts-plugin": "^1.11.0",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "astro-html-minifier-next": "^5.1.0",
     "browserslist": "^4.29.6",
     "colord": "^2.14.1",
@@ -22,11 +22,11 @@
     "modern-normalize": "^3.0.1",
     "node-vibrant": "^4.0.4",
     "tsp-solver-nn": "^1.0.0",
-    "typescript": "^7.1.0-dev.20261130.1"
+    "typescript": "^7.1.0-dev.20261202.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@types/node": "^26.6.11",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.170.0"
   }
 }
