@@ -25,7 +25,7 @@
     "typescript": "^7.1.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.12",
     "@cloudflare/vite-plugin": "^2.2.3",
     "@types/node": "^26.6.12",
     "cf": "^1.4.0"
