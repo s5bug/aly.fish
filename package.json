@@ -11,8 +11,6 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "^15.0.0",
-    "@astrojs/ts-content-mapper": "^0.2.1",
-    "@astrojs/ts-plugin": "^1.11.1",
     "astro": "^7.5.3",
     "astro-html-minifier-next": "^5.1.0",
     "browserslist": "^4.30.0",
@@ -21,13 +19,14 @@
     "lightningcss": "^1.33.0",
     "modern-normalize": "^3.0.1",
     "node-vibrant": "^4.0.4",
-    "tsp-solver-nn": "^1.0.0",
-    "typescript": "^7.1.2"
+    "tsp-solver-nn": "^1.0.0"
   },
   "devDependencies": {
+    "@astrojs/ts-content-mapper": "^0.2.1",
     "@biomejs/biome": "2.6.12",
     "@cloudflare/vite-plugin": "^2.2.3",
     "@types/node": "^26.6.12",
-    "cf": "^1.4.0"
+    "cf": "^1.4.0",
+    "typescript": "^7.1.2"
   }
 }

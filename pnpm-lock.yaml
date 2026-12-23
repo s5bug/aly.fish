@@ -17,12 +17,6 @@ importers:
       '@astrojs/cloudflare':
         specifier: ^15.0.0
         version: 15.0.0(@types/node@26.6.12)(astro@7.5.3(@types/node@26.6.12)(terser@5.51.4)(yaml@2.9.1))(terser@5.51.4)(workerd@1.20261217.1)(yaml@2.9.1)
-      '@astrojs/ts-content-mapper':
-        specifier: ^0.2.1
-        version: 0.2.1
-      '@astrojs/ts-plugin':
-        specifier: ^1.11.1
-        version: 1.11.1(typescript@7.1.2)
       astro:
         specifier: ^7.5.3
         version: 7.5.3(@types/node@26.6.12)(terser@5.51.4)(yaml@2.9.1)
@@ -50,10 +44,10 @@ importers:
       tsp-solver-nn:
         specifier: ^1.0.0
         version: 1.0.0
-      typescript:
-        specifier: ^7.1.2
-        version: 7.1.2
     devDependencies:
+      '@astrojs/ts-content-mapper':
+        specifier: ^0.2.1
+        version: 0.2.1
       '@biomejs/biome':
         specifier: 2.6.12
         version: 2.6.12
@@ -66,6 +60,9 @@ importers:
       cf:
         specifier: ^1.4.0
         version: 1.4.0(@types/node@26.6.12)
+      typescript:
+        specifier: ^7.1.2
+        version: 7.1.2
 
 packages:
 
@@ -169,10 +166,6 @@ packages:
   '@astrojs/ts-content-mapper@0.2.1':
     resolution: {integrity: sha512-RivmaL3S0R1I39rmCOiFJW/K511XXlDJMXyOrMeL/DPJpictXsT+F7qmRqSCYPghAj5sel65uqqR2vmmrkGrzQ==}
 
-  '@astrojs/ts-plugin@1.11.1':
-    resolution: {integrity: sha512-WO+2eiVhSVD1h4wL+RiIYjoCPx8xPfG/PNUvLRVSymKLP0qYTvuYjXnIb3c9uY3X1rk6OFUOX2M6GYDV7tY6dw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
   '@astrojs/underscore-redirects@1.0.5':
     resolution: {integrity: sha512-2aQPCe2BtcVUJJZ6teLFib89Xkt+vTnqDvmOxGKCaJYpuYbnx6ES7AC/82bTf0rpIvy0bUtw4VgKLjv00e8/2Q==}
 
@@ -180,9 +173,6 @@ packages:
     resolution: {integrity: sha512-0Vv7mdFsYnW8ubPxa+5Qbp/QBrG1q1T10ZoVyT/O2RM+3ZgQLvMKljWyx3EMrO6yQTY3smIMVjnkN0ff10PB0w==}
     peerDependencies:
       vite: ^8.3.3
-
-  '@astrojs/yaml2ts@0.2.4':
-    resolution: {integrity: sha512-8oddpOae35pJsXPQXhTkM0ypfKPskVsh2bCxRtbf7e+/Epw2nReakFYpLKjZMEr75CsoF203PMnCocpfz0s69A==}
 
   '@babel/helper-string-parser@7.29.20':
     resolution: {integrity: sha512-sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMww5db18ElaHSYjeQAJU6sDteBQSNRK9lJyOMPReVD5AzsFDAE2vhew==}
@@ -1165,28 +1155,6 @@ packages:
   '@vibrant/worker@4.0.4':
     resolution: {integrity: sha512-Q/R6PYhSMWCXEk/IcXbWIzIu7Z4b58ABkGvcdF8Y+q/7g+KnpxKW5x/jfQ/6ciyYSby13wZZoEdNr3QQVgsdBQ==}
 
-  '@volar/language-core@2.4.36':
-    resolution: {integrity: sha512-px5Bgk9lEeYJpnEsn86A1Rtz/KWzA0j+J/BbHOOdHlEH6N6nIxE9qvCO21STTjJ5neL9GmKYthAMjfeboil1Sw==}
-
-  '@volar/language-service@2.4.36':
-    resolution: {integrity: sha512-h8+7/BzMww3CDcG+fZPTAtQmnzPElYFpjRu0GlAB+Y2ASe7+8VVZ6vvCjQsuwio6KpeD1h4LgZZxUJoVlPf3Yw==}
-    peerDependencies:
-      typescript: <7
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
-  '@volar/source-map@2.4.36':
-    resolution: {integrity: sha512-Guja5M9n2UXgzLOpWHKAW9e7396Sl9HEcl8a0YzCA+uLuugTb1eR4MRDMkKxOF87eocotWxk/luxkbeJ6eguZQ==}
-
-  '@volar/typescript@2.4.36':
-    resolution: {integrity: sha512-MZWPEOwz8KUWr3aNZmTtnQ5GFtyiDLi09I9nbCRC4hH2RnNhskI07iTjSTOxTGdNXE95wKrxLyqijb98EVrfOw==}
-    peerDependencies:
-      typescript: <7
-    peerDependenciesMeta:
-      typescript:
-        optional: true
-
   abort-controller@3.0.0:
     resolution: {integrity: sha512-h8lQ8tacZYnR3vNQTgibj+tODHI5/+l06Au2Pcriv/Gmet0eaj4TwWH41sO9wnHDiQsEj19q0drzdWdeAHtweg==}
     engines: {node: '>=6.5'}
@@ -1750,9 +1718,6 @@ packages:
   pako@1.0.11:
     resolution: {integrity: sha512-4hLB8Py4zZce5s4yd9XzopqwVv/yGNhV1Bl8NTmCq1763HeK2+EwVTv+leGeL13Dnh2wfbqowVPXCIO0z4taYw==}
 
-  path-browserify@1.0.1:
-    resolution: {integrity: sha512-b7uo2UCUOYZcnF/3ID0lulOJi/bafxa1xPe7ZPsammBSpjSWQkjNxlt635YGS2MiR9GjvuXCtz2emr3jbsz98g==}
-
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
 
@@ -2157,18 +2122,6 @@ packages:
     resolution: {integrity: sha512-U6K7wa1t8jTZf7eoHJLKSNdHE0oi9r/+/4TSXWPSLQ2FSQVMYLR5TvzQHrYjwW/lLjq0eTm+pi8vWz4jSV7o4w==}
     engines: {node: '>=14.17.0'}
 
-  vscode-languageserver-protocol@3.18.7:
-    resolution: {integrity: sha512-5oItSZDTTehe0zXzwJCFUMso6RfUb2FWVTFfQxAesV3nTbkY1hjW3O6q8872M9TACEXFcALaU5xU37sGudYI8g==}
-
-  vscode-languageserver-textdocument@1.0.16:
-    resolution: {integrity: sha512-qeNEuOi9a3qkqRf7Gfez2WL2VwlBTLCNekHBGO9kxPVUp9XuY15yfTJ9jwvOwKI0I2MhUUfZq95NSp+LK1CLQg==}
-
-  vscode-languageserver-types@3.18.6:
-    resolution: {integrity: sha512-DEDtik4YupS+nOg4JxqJ2H5ec/m4tTD9a5mGcBVGYkQKZQo1AIF3ZToiP8+A0kUzyhyqX5dMnPDEnhtmzts7GA==}
-
-  vscode-uri@3.2.0:
-    resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
-
   webidl-conversions@3.0.1:
     resolution: {integrity: sha512-2JAn3z8AR6rjK8Sm8orRC0h/bcl/DqL7tRPdGZ4I1CjdF+EaMLmYxBHyXuKL849eucPFhvBoxMsflfOb8kxaeQ==}
 
@@ -2350,15 +2303,6 @@ snapshots:
       '@astrojs/astro2tsx': 0.1.6
       vscode-jsonrpc: 10.0.2
 
-  '@astrojs/ts-plugin@1.11.1(typescript@7.1.2)':
-    dependencies:
-      '@astrojs/astro2tsx': 0.1.6
-      '@astrojs/yaml2ts': 0.2.4
-      '@volar/language-core': 2.4.36
-      '@volar/typescript': 2.4.36(typescript@7.1.2)
-    transitivePeerDependencies:
-      - typescript
-
   '@astrojs/underscore-redirects@1.0.5': {}
 
   '@astrojs/vite-plugin-astro@0.1.8(vite@8.4.5(@types/node@26.6.12)(terser@5.51.4)(yaml@2.9.1))':
@@ -2375,10 +2319,6 @@ snapshots:
       zod: 4.6.7
     transitivePeerDependencies:
       - '@typescript-eslint/types'
-
-  '@astrojs/yaml2ts@0.2.4':
-    dependencies:
-      yaml: 2.9.1
 
   '@babel/helper-string-parser@7.29.20': {}
 
@@ -3155,30 +3095,6 @@ snapshots:
     dependencies:
       '@vibrant/types': 4.0.4
 
-  '@volar/language-core@2.4.36':
-    dependencies:
-      '@volar/source-map': 2.4.36
-
-  '@volar/language-service@2.4.36(typescript@7.1.2)':
-    dependencies:
-      '@volar/language-core': 2.4.36
-      vscode-languageserver-protocol: 3.18.7
-      vscode-languageserver-textdocument: 1.0.16
-      vscode-uri: 3.2.0
-    optionalDependencies:
-      typescript: 7.1.2
-
-  '@volar/source-map@2.4.36': {}
-
-  '@volar/typescript@2.4.36(typescript@7.1.2)':
-    dependencies:
-      '@volar/language-core': 2.4.36
-      '@volar/language-service': 2.4.36(typescript@7.1.2)
-      path-browserify: 1.0.1
-      vscode-uri: 3.2.0
-    optionalDependencies:
-      typescript: 7.1.2
-
   abort-controller@3.0.0:
     dependencies:
       event-target-shim: 5.0.1
@@ -3763,8 +3679,6 @@ snapshots:
 
   pako@1.0.11: {}
 
-  path-browserify@1.0.1: {}
-
   pathe@2.0.3: {}
 
   peek-readable@4.1.0: {}
@@ -4173,17 +4087,6 @@ snapshots:
       vite: 8.4.5(@types/node@26.6.12)(terser@5.51.4)(yaml@2.9.1)
 
   vscode-jsonrpc@10.0.2: {}
-
-  vscode-languageserver-protocol@3.18.7:
-    dependencies:
-      vscode-jsonrpc: 10.0.2
-      vscode-languageserver-types: 3.18.6
-
-  vscode-languageserver-textdocument@1.0.16: {}
-
-  vscode-languageserver-types@3.18.6: {}
-
-  vscode-uri@3.2.0: {}
 
   webidl-conversions@3.0.1: {}
 
